@@ -1,7 +1,7 @@
 import heapq
 
 class HospitalNavigationAssistant:
-    def __init__(self):
+    def _init_(self):
 
         self.graph = {
             'Entrance': [('Reception', 2), ('Emergency', 4)],
